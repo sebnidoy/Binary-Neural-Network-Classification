@@ -1,0 +1,20 @@
+# Markdown files (excluding README)
+*.md
+!README.md
+
+# PDFs
+*.pdf
+
+# virtual env
+venv/
+.venv/
+env/
+
+# YOLOv3 weights (large binary file, not tracked in version control)
+yolo/*.weights
+*.weights
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
